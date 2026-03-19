@@ -1,0 +1,14 @@
+[project]
+name = "signos"
+version = "0.1.0"
+description = "Constelação de Virgem e nome em código Morse usando PyOpenGL e Pygame"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pygame>=2.5.0",
+    "PyOpenGL>=3.1.7",
+    "PyOpenGL-accelerate>=3.1.7",
+]
+
+[project.scripts]
+signos = "constelacao_virgem:main"
